@@ -32,6 +32,7 @@
 - 2018 [Detection of deepfake video manipulation](https://www.researchgate.net/publication/329814168_Detection_of_Deepfake_Video_Manipulation) photo response non uniformity (PRNU) analysis
 - 2020 [Effective and fast deepfake detection method based on Haar wavelet transform](https://ieeexplore.ieee.org/abstract/document/9142077) blur inconsistencies
 - 2020 [Preliminary Forensics Analysis of DeepFake Images](https://arxiv.org/pdf/2004.12626.pdf) detection using fourier transformation
+- [Error Level Analysis](https://fotoforensics.com/tutorial-ela.php) A technique used to detect modification associated with inconsistent JPEG compression levels
 
 ### Single-frame Direct Deep Learning
 > WARNING: Detector neural net can be fooled, see these [paper1](https://arxiv.org/pdf/2003.10596.pdf) [paper2](https://arxiv.org/pdf/2002.12749.pdf)
@@ -57,7 +58,10 @@
 - 2019 [Limits of Deepfake Detection: A Robust Estimation Viewpoint](https://arxiv.org/pdf/1905.03493.pdf) hypothesis testing, also points out the high resolution image is harder to fake.
 
 ### Origin Tracing
-- 2019 [Combating deepfake videos using blockchain and smart contracts] use block chain to trace video origin
+- 2019 [Combating deepfake videos using blockchain and smart contracts](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8668407) use block chain to trace video origin
+
+### Others
+- [Deepface Online Detector](https://sensity.ai/about/) A cloud solution with API (formerly Deeptrace)
 
 ## Datasets
 - 2019 [FaceForensics++](https://arxiv.org/pdf/1901.08971.pdf) Google's dataset
