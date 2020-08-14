@@ -6,13 +6,13 @@
 
 ## Faking
 - 2014 [GAN](https://papers.nips.cc/paper/5423-generative-adversarial-nets.pdf) NOTE: GAN will improve fake quality but is not must-have. The key architecture for generating deepfake is the Deepfake Autoencoder (DFAE) structure.
-- 2016 [Face2Face: Real-Time Face Capture and Reenactment of RGB Videos](https://ieeexplore.ieee.org/document/7780631) real-time face enactment
+- 2016 [Face2Face: Real-Time Face Capture and Reenactment of RGB Videos](https://ieeexplore.ieee.org/document/7780631) real-time face reenactment
 - 2017 [Synthesizing obama: learning lip sync from audio](https://grail.cs.washington.edu/projects/AudioToObama/siggraph17_obama.pdf) generate obama speaking video from audio (needs to generate 3D face of the subject, a lot of manual work in masking)
 - 2017 [Deepfakes/faceswap](https://github.com/deepfakes/faceswap) face swap, source mimic target expression, superceeded by DeepFaceLab
 - 2017 [On Face Segmentation, Face Swapping, and Face Perception](https://arxiv.org/pdf/1704.06729.pdf) face swap, poor result
 - 2018 [StyleGAN](https://arxiv.org/pdf/1812.04948.pdf) image generation as a style transfer (not limited to face)
 - 2019 [StyleGAN2](https://arxiv.org/pdf/1912.04958.pdf) improved image quality
-- 2019 [FSGAN](https://arxiv.org/pdf/1908.05932.pdf) face swap and face enactment
+- 2019 [FSGAN](https://arxiv.org/pdf/1908.05932.pdf) face swap and face reenactment
 - 2019 [FaceShifter](https://arxiv.org/pdf/1912.13457.pdf) face swap that handles occlusion
 - 2020 [DeepFaceLab](https://arxiv.org/pdf/2005.05535.pdf) similar to Deepfakes/faceswap, better quality, handles occlusion and bad lighting. claimed to be hard to detect even with frequency domain analysis (Fig.7 in the paper).
 
