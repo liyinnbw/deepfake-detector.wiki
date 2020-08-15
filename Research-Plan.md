@@ -3,23 +3,24 @@
 Which subproblem to focus on?
 ```
 Digital Forensic / Media Forensic
-|__ Audio Fake
-|__ Visual Fake
-    |__ Video Fake
-        |__ Deep Fake
-            |__ By fake region:
-                |__ head
-                |__ face
-                |__ mouth
-                |__ ...
-            |__ By fake methods:
-                |__ DFAE
-                |__ StyleGAN
-                |__ FSGAN
-                |__ ...
-            |__ By fake quality:
-                |__ low effort low quality
-                |__ high effort high quality
+|__ Video Fake
+    |__ Audio Fake
+    |__ Visual Fake
+        |__ Video Face Fake
+            |__ Deep Fake
+                |__ By fake region:
+                    |__ head
+                    |__ face
+                    |__ mouth
+                    |__ ...
+                |__ By fake methods:
+                    |__ DFAE
+                    |__ StyleGAN
+                    |__ FSGAN
+                    |__ ...
+                |__ By fake quality:
+                    |__ low effort low quality
+                    |__ high effort high quality
 ```
 
 ## Possible approaches
@@ -34,14 +35,20 @@ Digital Forensic / Media Forensic
 - Origin Tracing (not interesting)
 - Multi method
 
+## An ideal detector should
+- Generalize well to unseen datasets (not only unseen videos, but also unseen faces, different lightings, different face angles)
+- Has long-lasting effectiveness (focus on features that are hard to fake, even if technology improves)
+- Fast & Scalable (as an indicator, most participating teams in facebook's deepfake challenge can classify a video within a few seconds)
+
+
 ## Potential Chanllenges
-- How to measure detector performance?
-- Model generalization (For the facebook deepfake challenge, top team in public test dataset achieved 82.56% precision, but top team in private test dataset achieved only 65.18 precision)
+- How to measure detector performance? What benchmarks to use? (facebook's [paper](https://arxiv.org/pdf/2006.07397.pdf) has a discussion on this)?
+- Model generalization (For the facebook deepfake challenge, top team in public test dataset achieved 82.56% precision, but top team in private test dataset achieved only 65.18 precision, this means models does not perform well on unseen faces)
 - Multi-face issues (more than 1 face in the video, 1 face is faked, the other is not, etc.)
-- Augmentation & Distraction methods used for training worth experimentation
+- Need to experiment with data augmentation to improve model accuracy.
 - We might have to ignore fake audio, because the public datasets contain very little fake audio
-- If auto generated fake video is further post processed with careful photoshopping to obvious defects, our detection method may not be able to spot fake. This challenge is related to the level of fakeness we discussed earlier. In our research we might need to constraint the level of fakeness we can robustly detect.
-- Explainable AI 
+- It might be difficult to find long-lasting, hard-to-fake features.
+- Explainable AI.
 
 ## Timeline
 
