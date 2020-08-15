@@ -14,6 +14,7 @@
 - 2019 [StyleGAN2](https://arxiv.org/pdf/1912.04958.pdf) improved image quality
 - 2019 [FSGAN](https://arxiv.org/pdf/1908.05932.pdf) face swap and face reenactment
 - 2019 [FaceShifter](https://arxiv.org/pdf/1912.13457.pdf) face swap that handles occlusion
+- 2019 [First Order Motion Model for Image Animation](https://aliaksandrsiarohin.github.io/first-order-model-website/) Another type of deepfake which animates a single image using a video
 - 2020 [DeepFaceLab](https://arxiv.org/pdf/2005.05535.pdf) similar to Deepfakes/faceswap, better quality, handles occlusion and bad lighting. claimed to be hard to detect even with frequency domain analysis (Fig.7 in the paper).
 
 ## Detecting
