@@ -67,3 +67,4 @@
 ## Datasets
 - 2019 [FaceForensics++](https://arxiv.org/pdf/1901.08971.pdf) Google's dataset
 - 2020 [Deep Fake Detection Challenge (DFDC)](https://arxiv.org/pdf/2006.07397.pdf) Facebook's dataset, the largest so far
+- 2020 [DeeperForensics-1.0](https://liming-jiang.com/projects/DrF1/DrF1.html) Another recent larget dataset
