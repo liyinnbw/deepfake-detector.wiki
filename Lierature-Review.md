@@ -37,6 +37,8 @@
 
 ### Single-frame Direct Deep Learning
 > WARNING: Detector neural net can be fooled, see these [paper1](https://arxiv.org/pdf/2003.10596.pdf) [paper2](https://arxiv.org/pdf/2002.12749.pdf)
+- 2020 [HcDFDNet - A lightweight real-time AI based Facial Forgery Detector for Compressed Videos](https://www.researchgate.net/profile/Parag_Dutta5/publication/342260269_HcDFDNet_-A_lightweight_real-time_AI_based_Facial_Forgery_Detector_for_Compressed_Videos/links/5eeb0b7b458515814a675d02/HcDFDNet-A-lightweight-real-time-AI-based-Facial-Forgery-Detector-for-Compressed-Videos.pdf)
+- 2018 [MesoNet: a Compact Facial Video Forgery Detection Network](https://ieeexplore.ieee.org/abstract/document/8630761)
 - 2015 [Deep learning for steganalysis via convolutional neural networks](https://www.semanticscholar.org/paper/Deep-learning-for-steganalysis-via-convolutional-Qian-Dong/f7100e9fd9b87c7d8cff9fea986254afadb392ea)
 - 2016 [A deep learning approach to universal image manipulation detection using a new convolutional layer](https://misl.ece.drexel.edu/wp-content/uploads/2017/07/Bayar_IHMMSec_2016.pdf)
 - 2017 [Automated face swapping and its detection](https://ieeexplore.ieee.org/document/8124497) use old machine learning models like MLP, SVM
